@@ -1,0 +1,5 @@
+kafka-python
+requests
+confluent-kafka[avro]
+fastavro
+python-dotenv
